@@ -89,6 +89,10 @@ docs/       documentation, diagrams and screenshots
 
 Built as an individual semester project (1st semester) of the Higher Diploma in Computer Science, specialisation Cloud Native, in spring 2025. Delivered in five two-week Scrum sprints; all 10 test cases passed.
 
+## License
+
+[MIT](LICENSE)
+
 ## Author
 
 Marlon Burri, [github.com/marlonburri03](https://github.com/marlonburri03)
